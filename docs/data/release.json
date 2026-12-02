@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
   "day_id": "2026-12-02",
-  "release_id": "26194e162c89b4513db9ef49ec619563f8526d44632fee3cfdd1c779c0c5b6b9",
+  "release_id": "9b57c64e2c9767322171422ce45733084a99f869136057f8f88f50f893368f43",
   "files": {
     "assets/latest-briefing.js": "118770c5b61eba09ca493a67d168e7188ef85388c608297e71ae0a18895e7d4b",
+    "assets/snapshot-objects/089e165a7d9dc982d880c995a1232e2d0df94c20ca673502757d8eddc33b10d9.webp": "089e165a7d9dc982d880c995a1232e2d0df94c20ca673502757d8eddc33b10d9",
     "assets/snapshot-objects/231c4d2e24d7ef8f7d0c3230e7b618cd59999db0d6af5f56f7cdee38d1aa18c0.webp": "231c4d2e24d7ef8f7d0c3230e7b618cd59999db0d6af5f56f7cdee38d1aa18c0",
     "assets/snapshot-objects/2d47d4ef8ca5b8b02ddc50074033d773b0182d596c5802b5625cf07e558febf1.webp": "2d47d4ef8ca5b8b02ddc50074033d773b0182d596c5802b5625cf07e558febf1",
     "assets/snapshot-objects/30506b8001560478be9e77e3b61dec9868082e61438e6e6b4a676bb75233999c.css": "30506b8001560478be9e77e3b61dec9868082e61438e6e6b4a676bb75233999c",
@@ -19,21 +20,24 @@
     "assets/snapshot-objects/8c0b4a36c0d9ed593dbbeaaed539de9e9a54e32fcacd04c15f9a9dd9a2a2983a.webp": "8c0b4a36c0d9ed593dbbeaaed539de9e9a54e32fcacd04c15f9a9dd9a2a2983a",
     "assets/snapshot-objects/8e26257cd15dfbe6b9d969d15c3488c93bd9a463443698d1b1937b2b2276f50c.css": "8e26257cd15dfbe6b9d969d15c3488c93bd9a463443698d1b1937b2b2276f50c",
     "assets/snapshot-objects/a38d1bcc6e29ea71154f5ecffc54ad3c639cf0aaaca571300bc71a3d6a9704f9.webp": "a38d1bcc6e29ea71154f5ecffc54ad3c639cf0aaaca571300bc71a3d6a9704f9",
+    "assets/snapshot-objects/a63284378970694fb14a4e78a796964c089ccee9f4d4b504ac7402e3b22fb442.webp": "a63284378970694fb14a4e78a796964c089ccee9f4d4b504ac7402e3b22fb442",
     "assets/snapshot-objects/a8af6fa8b62d2402f19a180fff6928411b62313ef825d20392737adb910d11e4.webp": "a8af6fa8b62d2402f19a180fff6928411b62313ef825d20392737adb910d11e4",
     "assets/snapshot-objects/a99c7c7155adec325e073f782e26c73cac2753e541fd72725af972a155da05b1.webp": "a99c7c7155adec325e073f782e26c73cac2753e541fd72725af972a155da05b1",
     "assets/snapshot-objects/b381bdc965a996c75c7eb479915010bf6ec06f2a50910e18c564b8fdce2e9158.webp": "b381bdc965a996c75c7eb479915010bf6ec06f2a50910e18c564b8fdce2e9158",
     "assets/snapshot-objects/b95750981168f7ff41d7b5edfe705975e5f13183deddcae1454866226b8317e5.css": "b95750981168f7ff41d7b5edfe705975e5f13183deddcae1454866226b8317e5",
     "assets/snapshot-objects/c165cd339d421037f4cd45778f737a87c51dddd9e86f4e51c2669a955287a1dd.webp": "c165cd339d421037f4cd45778f737a87c51dddd9e86f4e51c2669a955287a1dd",
     "assets/snapshot-objects/c8bdaf163ea60834d4bdd6808887f210d239fd0e7e9faf004d13235c3fd3b5b3.png": "c8bdaf163ea60834d4bdd6808887f210d239fd0e7e9faf004d13235c3fd3b5b3",
+    "assets/snapshot-objects/da9e71542ddb08b767568fcc0958cbb7060ba713929b34cf98575c42c07eb12e.webp": "da9e71542ddb08b767568fcc0958cbb7060ba713929b34cf98575c42c07eb12e",
     "assets/snapshot-objects/e4f8cfb9c8fea102aab022e1a4eabcff2b17955321fc46291f0de347edd4310c.webp": "e4f8cfb9c8fea102aab022e1a4eabcff2b17955321fc46291f0de347edd4310c",
     "assets/snapshot-objects/e81586839ff91d17a60dcf106c5f33018009d8e5be248f14e55445126ebc9e52.js": "e81586839ff91d17a60dcf106c5f33018009d8e5be248f14e55445126ebc9e52",
-    "data/day-latest.json": "09571228e3dfc8b3358441281813c2b81b98af3861ad1ab6e871953b7ad64151",
-    "data/day-snapshot.html": "702fc284b38a35382e4dd93b39a3872d456cbef1728082076d3c96f397dafcd5",
-    "data/days.json": "d71d8cf2f5da4b2a0612f91cee69d80a703b7d7572d45953d4ca7c27d9208d45",
-    "data/editions.json": "928983623be58523057bada426c9b202600aafbff1e0bf9e6b16c8ffe9554483",
-    "data/latest-snapshot.html": "f59e9049ad2c1bde3d7a05fd81da715b66ebe521ccaf5d160811657aa65c54ea",
-    "data/latest.json": "2cca77495cd99c9fccbfce338b79623d07768d57ce36e28bf3b11e7e3d93aa0b",
-    "index.html": "8ea8bcb8b503244268a144bcc662b22302ffbab0173e767bbe451b3e48fb3219"
+    "assets/snapshot-objects/efca0575e5bb1c678694389ce272a4aaf2b0c4364a00502d38ac3278666836ea.webp": "efca0575e5bb1c678694389ce272a4aaf2b0c4364a00502d38ac3278666836ea",
+    "data/day-latest.json": "ca32aab74c059c07472b8cb1b6195d4de9e1a03ae857faeac8934e9978a3b620",
+    "data/day-snapshot.html": "5ac38c4923f30e003f09727b87788ddc2d67cf276ec31c25f369df02332a4693",
+    "data/days.json": "d0706256de58ca9accbb6b5b1ed81ebd387a1a6e5adc4f57d64bfe5e3c9b0139",
+    "data/editions.json": "32c076b03216e22bf7be8a6eba8407801b9e0734e9308b67aeb43648b2f19983",
+    "data/latest-snapshot.html": "8a067560424b5bba3532d7c092419842d2af10761c1a28f8722c6ba5eb6f28c7",
+    "data/latest.json": "5e35f6be424601ab3a7a44e906e492d4e5a4a39cbdacb688d461278c4c3b94f7",
+    "index.html": "193ce11606de59eb2c8631597f1e09c2f0357c5fcd1b710cbb8e7427c8f37cd5"
   },
   "scope": "Central daily newspaper and compatibility descriptors; Wire remains independent."
 }
