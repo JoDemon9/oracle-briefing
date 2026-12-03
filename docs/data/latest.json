@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "status": "published",
-  "edition_id": "2026-12-02-evening",
-  "published_at": "2026-12-02T17:35:23.518781+00:00",
-  "edition_url": "https://jodemon9.github.io/Claude-Briefing/evening/2026-12-02.html",
+  "edition_id": "2026-12-03-midday",
+  "published_at": "2026-12-03T11:35:47.709287+00:00",
+  "edition_url": "https://jodemon9.github.io/Claude-Briefing/midday/2026-12-03.html",
   "html_url": "https://jodemon9.github.io/Claude-Briefing/latest.html",
-  "html_sha256": "8a067560424b5bba3532d7c092419842d2af10761c1a28f8722c6ba5eb6f28c7",
-  "version": "f36cefd85c5932757ba5245a4d796a08833b5b5384a2c2af7af59329c28dcefc"
+  "html_sha256": "e138c6fb358764fa210a6723c6d927b6d0011c3425fd9e0d6bed8e584c64ada3",
+  "version": "e762a4c9c5b1a27c62e34d189fcf9bca34931bb15c3a680d7fc15aa0b3725d79"
 }
