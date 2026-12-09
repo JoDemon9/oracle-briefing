@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T05:06:32.081658+00:00",
-  "last_success_at": "2026-12-09T05:06:32.081658+00:00",
+  "checked_at": "2026-12-09T19:00:06.348505+00:00",
+  "last_success_at": "2026-12-09T19:00:06.348505+00:00",
   "status": "ok",
   "successful_providers": 12,
   "total_providers": 12,
-  "new_items": 164,
+  "new_items": 235,
   "providers": {
     "BBC World": {
       "status": "ok",
-      "items": 31
+      "items": 36
     },
     "France 24": {
       "status": "ok",
@@ -21,7 +21,7 @@
     },
     "DW World": {
       "status": "ok",
-      "items": 149
+      "items": 151
     },
     "CNBC Top News": {
       "status": "ok",
@@ -45,7 +45,7 @@
     },
     "BBC Sport": {
       "status": "ok",
-      "items": 59
+      "items": 69
     },
     "Sky Sports": {
       "status": "ok",
