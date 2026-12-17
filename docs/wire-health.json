@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T07:47:58.078981+00:00",
-  "last_success_at": "2026-12-17T07:47:58.078981+00:00",
-  "status": "ok",
-  "successful_providers": 12,
+  "checked_at": "2026-12-17T15:07:37.482900+00:00",
+  "last_success_at": "2026-12-17T15:07:37.482900+00:00",
+  "status": "degraded",
+  "successful_providers": 11,
   "total_providers": 12,
-  "new_items": 152,
+  "new_items": 193,
   "providers": {
     "BBC World": {
       "status": "ok",
-      "items": 28
+      "items": 26
     },
     "France 24": {
-      "status": "ok",
-      "items": 24
+      "status": "error",
+      "items": 0,
+      "error": "HTTPError"
     },
     "Al Jazeera": {
       "status": "ok",
@@ -21,7 +22,7 @@
     },
     "DW World": {
       "status": "ok",
-      "items": 139
+      "items": 140
     },
     "CNBC Top News": {
       "status": "ok",
