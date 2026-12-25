@@ -1,5 +1,232 @@
 [
   {
+    "id": "86bb7fe7492253c5dd95eda97dd6681c3d2370c1365a609be1c9b25a4eb2f7fa",
+    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "snippet": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "source": "BBC World",
+    "category": "international",
+    "timestamp": 1798161675,
+    "published_at": "2026-12-25T01:21:15+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.522659+00:00",
+    "time_str": "25/12 03:21 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "7f1719abd3574a5519004d168b92da4e6404a637d0cc2c8048b7827f724341ec",
+    "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+    "snippet": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798161547,
+    "published_at": "2026-12-25T01:19:07+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.524552+00:00",
+    "time_str": "25/12 03:19 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "88a2c97d23a751cacff739de0ac5192ced620c3510f572f7c46c5ee2e809a1b6",
+    "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+    "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+    "snippet": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798161321,
+    "published_at": "2026-12-25T01:15:21+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.524615+00:00",
+    "time_str": "25/12 03:15 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "113597e92f204c17793c0fdca08629f47b4ad44d062cdff8408cc680b7f21daf",
+    "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+    "link": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
+    "snippet": "The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.",
+    "source": "DW World",
+    "category": "international",
+    "timestamp": 1798159020,
+    "published_at": "2026-12-25T00:37:00+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.525565+00:00",
+    "time_str": "25/12 02:37 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "a74a36018f262860820b7d4264d4e778fb788dfff43b7518b90e4566ef954ee0",
+    "title": "A Christmas message from the International Space Station",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+    "snippet": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798158969,
+    "published_at": "2026-12-25T00:36:09+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.524670+00:00",
+    "time_str": "25/12 02:36 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "1bf6556eb73a04d84263e83bddf182682fa657c9c731d6efa520696b908b2a6d",
+    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+    "snippet": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+    "source": "CNBC Top News",
+    "category": "finance",
+    "timestamp": 1798158145,
+    "published_at": "2026-12-25T00:22:25+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.526723+00:00",
+    "time_str": "25/12 02:22 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "b213ac95ab8a5330a0b6ec819c8f3a2f09daf11502c5c249d20001ca604b0afe",
+    "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+    "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+    "snippet": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798158085,
+    "published_at": "2026-12-25T00:21:25+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.524727+00:00",
+    "time_str": "25/12 02:21 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "1cc383fc0cc9f8000dbb09d8f4eaa6ea92cb02168ab628bf6b5c232e25baa356",
+    "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+    "snippet": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798156800,
+    "published_at": "2026-12-25T00:00:00+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.524840+00:00",
+    "time_str": "25/12 02:00 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "6a4a61036107d9d6d085705f677f4ad753a0a19ab533f18121758023eeddc2a9",
+    "title": "Paul knocked out before farcical KSI confrontation",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+    "snippet": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+    "source": "BBC Sport",
+    "category": "sports",
+    "timestamp": 1798156351,
+    "published_at": "2026-12-24T23:52:31+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.529923+00:00",
+    "time_str": "25/12 01:52 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "8f4a61155114a70a8c025bee19f8e9ea2b3372ba81cc9cda299f7bf8b78c5795",
+    "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+    "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+    "snippet": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798155420,
+    "published_at": "2026-12-24T23:37:00+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.524906+00:00",
+    "time_str": "25/12 01:37 · Κύπρος",
+    "is_breaking": true,
+    "tags": [
+      "cyberattack"
+    ]
+  },
+  {
+    "id": "cae21844961cc3db3029454803b42ad4e82b6adae02058c0384fece78154e8e6",
+    "title": "Libya’s eastern commander hands military command to son in succession move",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+    "snippet": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798154898,
+    "published_at": "2026-12-24T23:28:18+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.525005+00:00",
+    "time_str": "25/12 01:28 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "cd7b879fae2f1b1cfb25915e163d0142ad53ceab8d969bebb9bea9e8de31d532",
+    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+    "snippet": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+    "source": "BBC Sport",
+    "category": "sports",
+    "timestamp": 1798153365,
+    "published_at": "2026-12-24T23:02:45+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.529807+00:00",
+    "time_str": "25/12 01:02 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "7d855a439ca96d5837326386c7c8e1ec7ada6217e39059e81ee9e312742463b9",
+    "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+    "snippet": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+    "source": "BBC World",
+    "category": "international",
+    "timestamp": 1798152949,
+    "published_at": "2026-12-24T22:55:49+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.523509+00:00",
+    "time_str": "25/12 00:55 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "5da212fe328a19b8b2d0623b4fea0b8277f21e88e6152a917dbe19dbcaf1861d",
+    "title": "Reuters: Στην Ινδονησία μεταφέρονται τις επόμενες ώρες οι τουρκικοί S-400",
+    "link": "https://www.sigmalive.com/news/international/1343218/reuters-stin-indonisia-metaferontai-tis-epomenes-wres-oi-toyrkiki-s-400",
+    "snippet": "Τη μεταφορά των ρωσικών αντιαεροπορικών συστημάτων S-400 στην Ινδονησία ετοιμάζεται να ξεκινήσει τις επόμενες ώρες η Τουρκία, σύμφωνα με αποκλειστικό δημοσίευμα του Reuters, σε μια κίνηση που στοχεύει να κλείσει την πολυετή κρίση με την Ουάσινγκτον και να επαναφέρει την Άγκυρα στο πρόγραμμα των αμερ",
+    "source": "Sigmalive",
+    "category": "cyprus",
+    "timestamp": 1798152228,
+    "published_at": "2026-12-24T22:43:48+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.528636+00:00",
+    "time_str": "25/12 00:43 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "d9c1fe51379c45c7592eaafa14e44c5ef72a0ffa7b34efc1873100a4c35b2a2d",
+    "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+    "snippet": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+    "source": "BBC Sport",
+    "category": "sports",
+    "timestamp": 1798152072,
+    "published_at": "2026-12-24T22:41:12+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.529867+00:00",
+    "time_str": "25/12 00:41 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "46feff8ec9043767d472996b2f8e4c6d2645ea5f3669807f2aedb5ee92a8df04",
+    "title": "What’s behind the $1 trillion US holiday shopping spree?",
+    "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+    "snippet": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798150101,
+    "published_at": "2026-12-24T22:08:21+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.525073+00:00",
+    "time_str": "25/12 00:08 · Κύπρος",
+    "is_breaking": true,
+    "tags": [
+      "inflation"
+    ]
+  },
+  {
+    "id": "2420738d6f2d30c7d1d190dcf8ae628259abadbf1d2868a5ad5c7f7ad3ba7382",
+    "title": "«Είμαστε κακά παιδιά;»: Συνέλαβαν μεθυσμένο «Άγιο Βασίλη» μετά από τροχαίο – Οι απίθανοι διάλογοι με τους αστυνομικούς",
+    "link": "https://www.philenews.com/syzitountai-sto-diadiktyo/article/1813002/imaste-kaka-pedia-astinomiki-sinelavan-methismeno-agio-vasili-meta-apo-trocheo-i-apithani-dialogi-me-tous-astinomikous/",
+    "snippet": "Ένα απρόσμενο περιστατικό με πρωταγωνιστή έναν οδηγό ντυμένο Άγιο Βασίλη κατέγραψαν οι αστυνομικές Αρχές στην πολιτεία της Ουάσινγκτον, στις ΗΠΑ, λίγες ημέρες πριν από τα Χριστούγεννα. Ο άνδρας συνελήφθη ως ύποπτος για οδήγηση υπό την επήρεια αλκοόλ, έπειτα από τροχαίο ατύχημα σε δρόμο που είχε καλυ",
+    "source": "Philenews",
+    "category": "cyprus",
+    "timestamp": 1798148371,
+    "published_at": "2026-12-24T21:39:31+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.527960+00:00",
+    "time_str": "24/12 23:39 · Κύπρος",
+    "is_breaking": false
+  },
+  {
     "id": "6b0a100d55a296fe2b364348f357730720fa287dd8d9964cd5a90f1bf3d72db1",
     "title": "Storms spark US holiday travel chaos",
     "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
@@ -10,6 +237,32 @@
     "published_at": "2026-12-24T21:31:00+00:00",
     "retrieved_at": "2026-12-24T21:36:56.141790+00:00",
     "time_str": "24/12 23:31 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "509a23377b3a5283a17775a474a7b4867a9a71b56412ee6916334376a473d2f9",
+    "title": "Trump says weighing whether Cuba military action necessary",
+    "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+    "snippet": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
+    "source": "France 24",
+    "category": "international",
+    "timestamp": 1798147780,
+    "published_at": "2026-12-24T21:29:40+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.523826+00:00",
+    "time_str": "24/12 23:29 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "51589b1eccab1cf93597c9d6c20b3a3d062de1bb479b09056be509c28eb0863e",
+    "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+    "snippet": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798147756,
+    "published_at": "2026-12-24T21:29:16+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.525173+00:00",
+    "time_str": "24/12 23:29 · Κύπρος",
     "is_breaking": false
   },
   {
@@ -105,6 +358,19 @@
     "category": "cyprus",
     "timestamp": 1798144833,
     "published_at": "2026-12-24T20:40:33+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.528156+00:00",
+    "time_str": "24/12 22:40 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "f4ae6b65bc497f91b802105bfef6b2adc5f1c87183f64ced0856a2082959233e",
+    "title": "Αεροσκάφος με 196 επιβαίνοντες βγήκε από τον διάδρομο την ώρα της προσγείωσης, λόγω πάγου – Αναστάτωση στο αεροδρόμιο της Μινεάπολης",
+    "link": "https://www.philenews.com/kosmos/article/1812992/aeroskafos-me-196-epivenontes-vgike-apo-ton-trochodromo-mesa-sta-chionia-anastatosi-sto-aerodromio-tis-mineapolis/",
+    "snippet": "Αναστάτωση προκλήθηκε την παραμονή των Χριστουγέννων στο διεθνές αεροδρόμιο Μινεάπολις-Σεν Πολ, στη Μινεσότα, όταν αεροσκάφος της Delta Air Lines βγήκε από την ασφαλτοστρωμένη επιφάνεια κατά την τροχοδρόμησή του, εν μέσω έντονης χιονόπτωσης. Στο αεροσκάφος επέβαιναν συνολικά 196 άτομα, εκ των οποίων",
+    "source": "Philenews",
+    "category": "cyprus",
+    "timestamp": 1798144833,
+    "published_at": "2026-12-24T20:40:33+00:00",
     "retrieved_at": "2026-12-24T21:36:56.145108+00:00",
     "time_str": "24/12 22:40 · Κύπρος",
     "is_breaking": false
@@ -120,6 +386,19 @@
     "published_at": "2026-12-24T20:33:05+00:00",
     "retrieved_at": "2026-12-24T21:36:56.145187+00:00",
     "time_str": "24/12 22:33 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "8f429da8aa7bb8d1aa8ff757b7e88047a3e9206896dba85e235ece99b2e827d2",
+    "title": "Περού: Σε 64 ανήλθε ο αριθμός των νεκρών από την κατολίσθηση λάσπης",
+    "link": "https://www.sigmalive.com/news/international/1343217/perou-se-64-anilthe-o-arithmos-ton-nekrwn-apo-tin-katolisthisi-laspis",
+    "snippet": "Η καταστροφική κατολίσθηση στο νότιο Περού προκάλεσε τον θάνατο τουλάχιστον 64 ανθρώπων, ανακοίνωσαν σήμερα οι περιφερειακές αρχές, την ώρα που η χώρα αυτή της νότιας Αμερικής είναι αντιμέτωπη με τις συνέπειες των σφοδρών βροχοπτώσεων λόγω του πολύ ισχυρού καιρικού φαινομένου Ελ Νίνιο. Ο νεότερος απ",
+    "source": "Sigmalive",
+    "category": "cyprus",
+    "timestamp": 1798144312,
+    "published_at": "2026-12-24T20:31:52+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.528705+00:00",
+    "time_str": "24/12 22:31 · Κύπρος",
     "is_breaking": false
   },
   {
@@ -217,19 +496,6 @@
     "is_breaking": false
   },
   {
-    "id": "56f421699bcbfbb6ad56b410ceb902167d2abea252162300604ecf52792d176c",
-    "title": "Τζόκερ: Αυτοί είναι οι τυχεροί αριθμοί για τα €5.800.000",
-    "link": "https://www.philenews.com/kipros/koinonia/article/1812984/tzoker-afti-ine-i-ticheri-arithmi-gia-ta-e5-800-000-4/",
-    "snippet": "Πραγματοποιήθηκε απόψε, Πέμπτη 24/12/2026, η κλήρωση Τζόκερ του Allwyn ΟΠΑΠ όπου ένας ή περισσότεροι τυχεροί θα μοιραστούν τουλάχιστον €5.800.000. Οι αριθμοί που κληρώθηκαν είναι: 29, 12, 43, 20, 11. Τζόκερ ο αριθμός: 11 Οι κληρώσεις Τζόκερ του Allwyn ΟΠΑΠ πραγματοποιούνται κάθε Τρίτη, Πέμπτη και Κυ",
-    "source": "Philenews",
-    "category": "cyprus",
-    "timestamp": 1798142767,
-    "published_at": "2026-12-24T20:06:07+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.145338+00:00",
-    "time_str": "24/12 22:06 · Κύπρος",
-    "is_breaking": false
-  },
-  {
     "id": "c148cfa53d85e5433458174f5fe09d87fdce8b48732ecf42883b79562b6e463d",
     "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
     "link": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
@@ -240,6 +506,22 @@
     "published_at": "2026-12-24T19:54:09+00:00",
     "retrieved_at": "2026-12-24T21:36:56.138674+00:00",
     "time_str": "24/12 21:54 · Κύπρος",
+    "is_breaking": true,
+    "tags": [
+      "ceasefire"
+    ]
+  },
+  {
+    "id": "79b958a5609dc89691422aad28b1872ab5b8f6840fa9c216e05c50fd4443f306",
+    "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+    "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+    "snippet": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+    "source": "BBC World",
+    "category": "international",
+    "timestamp": 1798142036,
+    "published_at": "2026-12-24T19:53:56+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.523384+00:00",
+    "time_str": "24/12 21:53 · Κύπρος",
     "is_breaking": true,
     "tags": [
       "ceasefire"
@@ -259,30 +541,20 @@
     "is_breaking": false
   },
   {
-    "id": "b4fb59cecb82814b7405dba1b1ef93641bb18a38e3138e35feff685b6913037c",
-    "title": "Ιράκ: Τουλάχιστον 5 νεκροί από επίθεση σε δύο οχήματα νότια της Βαγδάτης",
-    "link": "https://www.sigmalive.com/news/international/1343214/irak-toylakhiston-5-nekri-apo-epithesi-se-dyo-okhimata-notia-tis-baghdatis",
-    "snippet": "Τουλάχιστον πέντε άνθρωποι σκοτώθηκαν εξαιτίας επίθεσης drone εναντίον δύο αυτοκινήτων στην Τζουρφ αλ Σάχαρ, περιοχή η οποία βρίσκεται 60 χιλιόμετρα νότια της Βαγδάτης και θεωρείται προπύργιο της φιλοϊρανικής οργάνωσης Καταέμπ Χεζμπολάχ. Τα αυτοκίνητα που επλήγησαν φέρονται να ανήκουν σε μέλη της συ",
-    "source": "Sigmalive",
-    "category": "cyprus",
-    "timestamp": 1798141677,
-    "published_at": "2026-12-24T19:47:57+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.146340+00:00",
-    "time_str": "24/12 21:47 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "65f0adee82f56eb7ad0405344432a3c90ba8745143bc089fd977207d8e022684",
-    "title": "Λιβύη: Ο Χαλίφα Χαφτάρ παρέδωσε την ηγεσία των ενόπλων δυνάμεων στον γιο του",
-    "link": "https://www.sigmalive.com/news/international/1343213/livyi-o-xalifa-xaftar-paredose-tin-ighesia-ton-enoplon-dinameon-ston-ghio-toy",
-    "snippet": "Ο ισχυρός άνδρας της ανατολικής Λιβύης, στρατάρχης Χαλίφα Χαφτάρ, ανακοίνωσε απόψε ότι παραδίδει τη διοίκηση των ενόπλων δυνάμεων στον γιο του, τον Σαντάμ Χαφτάρ, μια διαδοχή που εδραιώνει την εξουσία της οικογένειας στο ανατολικό και μεγάλο μέρος του νότιου τμήματος της χώρας. Στην ομιλία του για τ",
-    "source": "Sigmalive",
-    "category": "cyprus",
-    "timestamp": 1798141376,
-    "published_at": "2026-12-24T19:42:56+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.146400+00:00",
-    "time_str": "24/12 21:42 · Κύπρος",
-    "is_breaking": false
+    "id": "6932a3f6fa7779b7d6b43134f0dab666d77f8a90a8dab0e557f35068906398a5",
+    "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+    "snippet": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798140979,
+    "published_at": "2026-12-24T19:36:19+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.525281+00:00",
+    "time_str": "24/12 21:36 · Κύπρος",
+    "is_breaking": true,
+    "tags": [
+      "explosion"
+    ]
   },
   {
     "id": "4add993b43a1e8659263c2a29d23092263a02c8636afb19b159d3813d8f72c16",
@@ -301,19 +573,6 @@
     ]
   },
   {
-    "id": "2c7aeca10881fafe5e813f0618f5d11661eb54113d550c447cd9e2be0d2eb4bb",
-    "title": "Τραμπ για επέμβαση στην Κούβα: «Εντός των επόμενων εβδομάδων θα αποφασίσουμε»",
-    "link": "https://www.sigmalive.com/news/international/1343212/tramp-ghia-epemvasi-stin-kouva-entos-ton-epomenon-evdomadon-tha-apofasisoyme",
-    "snippet": "Ο πρόεδρος των ΗΠΑ Ντόναλντ Τραμπ δήλωσε απόψε ότι θα αποφασίσει «εντός των επόμενων εβδομάδων» αν θα προχωρήσει σε στρατιωτική επέμβαση στην Κούβα, την ώρα που η ένταση μεταξύ Ουάσιγκτον και Αβάνας κλιμακώνεται.«Δεν ξέρουμε, αλλά τις επόμενες εβδομάδες θα το αποφασίσουμε», είπε σε τηλεφωνική συνέντ",
-    "source": "Sigmalive",
-    "category": "cyprus",
-    "timestamp": 1798140751,
-    "published_at": "2026-12-24T19:32:31+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.146459+00:00",
-    "time_str": "24/12 21:32 · Κύπρος",
-    "is_breaking": false
-  },
-  {
     "id": "e3e25bb2e931388b88a06c30aba8b221e80d033971aaf0048ca5e95f4cfdddad",
     "title": "Three killed, several injured in Damascus taxi explosion",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
@@ -330,32 +589,6 @@
     ]
   },
   {
-    "id": "24536aba5750917b7e7946e5b4bc5338eb823d8aa584ed567f31fe64506af682",
-    "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-    "link": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-    "snippet": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798139876,
-    "published_at": "2026-12-24T19:17:56+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.140811+00:00",
-    "time_str": "24/12 21:17 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "8dae6779b7b62c68f1bf3746de6d560ff7fb4a3847ae27a4fa803353e34896d2",
-    "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
-    "link": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
-    "snippet": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as",
-    "source": "France 24",
-    "category": "international",
-    "timestamp": 1798138787,
-    "published_at": "2026-12-24T18:59:47+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.138776+00:00",
-    "time_str": "24/12 20:59 · Κύπρος",
-    "is_breaking": false
-  },
-  {
     "id": "65c8f7bac7ffedbd3554183c61819a4afa1fe81c0e139eaff04d9856e41a6d4f",
     "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
     "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
@@ -366,35 +599,6 @@
     "published_at": "2026-12-24T18:59:18+00:00",
     "retrieved_at": "2026-12-24T21:36:56.148211+00:00",
     "time_str": "24/12 20:59 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "783ea599d2adea1d17a1580ea2f48ef3b81b6160b265f1a3f8294c047064f2be",
-    "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-    "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
-    "snippet": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.",
-    "source": "DW World",
-    "category": "international",
-    "timestamp": 1798138740,
-    "published_at": "2026-12-24T18:59:00+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.141839+00:00",
-    "time_str": "24/12 20:59 · Κύπρος",
-    "is_breaking": true,
-    "tags": [
-      "ceasefire"
-    ]
-  },
-  {
-    "id": "d2cc31eccbe799f95bc5d716eb8fc3772bca171c49e2b0fe4ce62381d6b7570b",
-    "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-    "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-    "snippet": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798138274,
-    "published_at": "2026-12-24T18:51:14+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.140880+00:00",
-    "time_str": "24/12 20:51 · Κύπρος",
     "is_breaking": false
   },
   {
@@ -411,19 +615,6 @@
     "is_breaking": false
   },
   {
-    "id": "48578c61daf8a9d9cf5a995a2890a84eeed73e873694e1b69975e39658fc1281",
-    "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-    "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-    "snippet": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798137482,
-    "published_at": "2026-12-24T18:38:02+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.140944+00:00",
-    "time_str": "24/12 20:38 · Κύπρος",
-    "is_breaking": false
-  },
-  {
     "id": "096d2d974d6ff730fa8510f9ccf8ad17643bbd479d881d031478064a0e580d65",
     "title": "Draper to skip Australian Open as comeback delayed",
     "link": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
@@ -437,69 +628,20 @@
     "is_breaking": false
   },
   {
-    "id": "e15c3c7e09639b8fbe6d09f1a453e191b69b2795ad203278da0481bbbfc8ea9c",
-    "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-    "snippet": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-    "source": "BBC World",
-    "category": "international",
-    "timestamp": 1798135732,
-    "published_at": "2026-12-24T18:08:52+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.138266+00:00",
-    "time_str": "24/12 20:08 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "eff6d6e8625f2a6f45f71594628ddf60edc00d5974e4c73a6d98007aeb69734e",
-    "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-    "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-    "snippet": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798135312,
-    "published_at": "2026-12-24T18:01:52+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.141013+00:00",
-    "time_str": "24/12 20:01 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "62fe21abe75bd20762ad5f0b6062d01bc8f18cdb04e85e6dc3ab269910104956",
-    "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-    "link": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
-    "snippet": "Sri Lanka stumble in pursuit of India&#039;s 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798134982,
-    "published_at": "2026-12-24T17:56:22+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.141080+00:00",
-    "time_str": "24/12 19:56 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "ab5020bb9d042968e496e74280dc28358e7508ae731db983208f426fd10f04b0",
-    "title": "Yemen’s children take on the burden of feeding families as war rages",
-    "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-    "snippet": "Yemen&#039;s war and economic struggles drive children into labour markets, becoming lifelines for their families.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798133884,
-    "published_at": "2026-12-24T17:38:04+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.141143+00:00",
-    "time_str": "24/12 19:38 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "83fa5731a09338df28fe7bb3f5febc352f37439f6d2afcdc876191f0e2069e86",
-    "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-    "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-    "snippet": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-    "source": "BBC World",
-    "category": "international",
-    "timestamp": 1798133586,
-    "published_at": "2026-12-24T17:33:06+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.138350+00:00",
-    "time_str": "24/12 19:33 · Κύπρος",
-    "is_breaking": false
+    "id": "7f58e0507d69fc735d5371fe76b08ef503fb4f859fbb6ebd8012506415f4446a",
+    "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+    "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+    "snippet": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.",
+    "source": "CNBC Markets",
+    "category": "finance",
+    "timestamp": 1798135501,
+    "published_at": "2026-12-24T18:05:01+00:00",
+    "retrieved_at": "2026-12-25T01:54:09.527396+00:00",
+    "time_str": "24/12 20:05 · Κύπρος",
+    "is_breaking": true,
+    "tags": [
+      "inflation"
+    ]
   },
   {
     "id": "7ec6cc34e67608ea2a7ae0262e05674c02cce89ed26dd7fb990ae1910149c35b",
@@ -528,103 +670,6 @@
     "is_breaking": false
   },
   {
-    "id": "ecdddb6aed7ff1f5a1234fd6b978cf472d0dd3879261f68ce1dc8945d9af2e12",
-    "title": "Why Dragons are hoping it's 24th time lucky",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o?at_medium=RSS&at_campaign=rss",
-    "snippet": "Dragons look to end a 12-year run of 23 consecutive league defeats by Cardiff when the two rivals meet at Rodney Parade on 26 December.",
-    "source": "BBC Sport",
-    "category": "sports",
-    "timestamp": 1798132950,
-    "published_at": "2026-12-24T17:22:30+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.148488+00:00",
-    "time_str": "24/12 19:22 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "efb380cf703ff6adbeaa4167a90834642148d0595cc948a784f9718ff5f385e5",
-    "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-    "link": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-    "snippet": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798132911,
-    "published_at": "2026-12-24T17:21:51+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.141210+00:00",
-    "time_str": "24/12 19:21 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "c259a07b1b37c8477d93d04da6cb7fd75095081558623b3fb71f84deb7b5ec3c",
-    "title": "Christmas: What do Ukrainians and Russians think about the truce?",
-    "link": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-    "snippet": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of Zaporizhzhia after the truce began late on Wednesday. And in the eastern city of Krama",
-    "source": "France 24",
-    "category": "international",
-    "timestamp": 1798132511,
-    "published_at": "2026-12-24T17:15:11+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.138904+00:00",
-    "time_str": "24/12 19:15 · Κύπρος",
-    "is_breaking": true,
-    "tags": [
-      "ceasefire"
-    ]
-  },
-  {
-    "id": "d99a0bb3742aebe3fb211c9b10e9f753f84c541716cbca53f16a199e9bd54646",
-    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "snippet": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-    "source": "BBC World",
-    "category": "international",
-    "timestamp": 1798132475,
-    "published_at": "2026-12-24T17:14:35+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.137043+00:00",
-    "time_str": "24/12 19:14 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "5ba4cb516f2ee47c6c128ff96427a1b30f82d155b9deb13b61eb28de637a7e25",
-    "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-    "link": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-    "snippet": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and “prosciutto”, arguing it will undermine protected European specialities.",
-    "source": "France 24",
-    "category": "international",
-    "timestamp": 1798131818,
-    "published_at": "2026-12-24T17:03:38+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.139053+00:00",
-    "time_str": "24/12 19:03 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "a8f7f1f289be38b173cc04d94d58997ceca49b61586bc11f8926be925e8880be",
-    "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
-    "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
-    "snippet": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emma",
-    "source": "France 24",
-    "category": "international",
-    "timestamp": 1798131671,
-    "published_at": "2026-12-24T17:01:11+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.139207+00:00",
-    "time_str": "24/12 19:01 · Κύπρος",
-    "is_breaking": true,
-    "tags": [
-      "ceasefire"
-    ]
-  },
-  {
-    "id": "ef5e3205b258d09f1682ec3a99c19429cbe1ba40e2bbc7c40b776bfa448ddc96",
-    "title": "Disciplined England target statement series win to end year of chaos",
-    "link": "https://www.skysports.com/cricket/news/12040/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion",
-    "snippet": "What a difference a year makes, eh?",
-    "source": "Sky Sports",
-    "category": "sports",
-    "timestamp": 1798131600,
-    "published_at": "2026-12-24T17:00:00+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.149447+00:00",
-    "time_str": "24/12 19:00 · Κύπρος",
-    "is_breaking": false
-  },
-  {
     "id": "a0b974f5f13b1a5ef79b4be90bc3f73b3ccc3dfd5d73c374fb8b4b79fae4cbfe",
     "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
     "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
@@ -648,19 +693,6 @@
     "published_at": "2026-12-24T16:34:28+00:00",
     "retrieved_at": "2026-12-24T21:36:56.143081+00:00",
     "time_str": "24/12 18:34 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "d9d429aec3c46eb2fc27e67c9f6d9082774007e6c157614aab761691d28cfc9d",
-    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-    "snippet": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-    "source": "BBC Sport",
-    "category": "sports",
-    "timestamp": 1798129539,
-    "published_at": "2026-12-24T16:25:39+00:00",
-    "retrieved_at": "2026-12-24T16:33:01.975782+00:00",
-    "time_str": "24/12 18:25 · Κύπρος",
     "is_breaking": false
   },
   {
@@ -781,32 +813,6 @@
     "published_at": "2026-12-24T00:40:47+00:00",
     "retrieved_at": "2026-12-24T01:58:08.132752+00:00",
     "time_str": "24/12 02:40 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "460670a25629870accecad813b5b9f06f7474e5fff16f4d0e5015d52a633e386",
-    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-    "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-    "snippet": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-    "source": "CNBC Markets",
-    "category": "finance",
-    "timestamp": 1798070289,
-    "published_at": "2026-12-23T23:58:09+00:00",
-    "retrieved_at": "2026-12-24T21:36:56.144158+00:00",
-    "time_str": "24/12 01:58 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "460670a25629870accecad813b5b9f06f7474e5fff16f4d0e5015d52a633e386",
-    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-    "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-    "snippet": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-    "source": "CNBC Markets",
-    "category": "finance",
-    "timestamp": 1798070289,
-    "published_at": "2026-12-23T23:58:09+00:00",
-    "retrieved_at": "2026-12-24T16:33:01.970432+00:00",
-    "time_str": "24/12 01:58 · Κύπρος",
     "is_breaking": false
   }
 ]
