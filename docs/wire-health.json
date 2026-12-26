@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T01:49:21.956739+00:00",
-  "last_success_at": "2026-12-26T01:49:21.956739+00:00",
-  "status": "ok",
-  "successful_providers": 12,
+  "checked_at": "2026-12-26T08:43:15.444211+00:00",
+  "last_success_at": "2026-12-26T08:43:15.444211+00:00",
+  "status": "degraded",
+  "successful_providers": 11,
   "total_providers": 12,
-  "new_items": 45,
+  "new_items": 111,
   "providers": {
     "BBC World": {
       "status": "ok",
-      "items": 23
+      "items": 25
     },
     "France 24": {
-      "status": "ok",
-      "items": 24
+      "status": "error",
+      "items": 0,
+      "error": "HTTPError"
     },
     "Al Jazeera": {
       "status": "ok",
@@ -45,7 +46,7 @@
     },
     "BBC Sport": {
       "status": "ok",
-      "items": 74
+      "items": 71
     },
     "Sky Sports": {
       "status": "ok",
