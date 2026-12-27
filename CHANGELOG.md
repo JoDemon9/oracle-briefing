@@ -2,6 +2,16 @@
 
 ## 2026-12-27
 
+- The portal could pass while every daily change timestamp was missing.
+  tests/daily_smoke.py now checks both edition counts, explicit change times,
+  exact visible story IDs, a tag intersection and clearing filters against the
+  saved day. The existing offline mobile and no-JavaScript desktop sessions
+  cover the behavior without a network request or another browser launch.
+- Reproduced the missing change times with the December 27 saved copy.
+  Both cases passed on the same day rebuilt with the corrected renderer in a
+  temporary portal. All 19 portal unit tests passed on Windows. The publisher
+  owns saved assets and data. No changes to the Wire or scheduled procedures.
+
 - Five tests in tests/test_daily_release.py copied every saved website file.
   Copy the exact day manifest into an independent temporary tree and verify
   equality before corrupting any file. Keep the missing identity test and

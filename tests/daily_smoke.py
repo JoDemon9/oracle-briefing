@@ -3,6 +3,7 @@ import argparse
 import functools
 import importlib.util
 import json
+from datetime import datetime
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
 from pathlib import Path
 import threading
@@ -25,9 +26,61 @@ def integrity(root):
     return receipt
 
 
+def check_saved_day(page, expected, day, js):
+    """Compare the offline portal to the saved newspaper, including exact filter results."""
+    links=expected.select('.edition-desk a')
+    count=f"{len(links)}/{len(links)+len(day['missing_slots'])}"
+    assert count in page.locator('.edition-count').text_content()
+    assert count in page.locator('.mobile-editions > summary').text_content()
+    for selector in ('.edition-desk','.mobile-edition-links'):
+        assert page.locator(selector+' a').count()==len(links)
+    if not expected.select_one('[data-intelligence-controls]'):
+        return
+    cards=expected.select('[data-intelligence-story]')
+    ids=[card['data-story-id'] for card in cards]
+    assert ids and len(ids)==len(set(ids))
+    def visible():
+        return page.locator('[data-intelligence-story]:visible').evaluate_all('(nodes)=>nodes.map(n=>n.dataset.storyId)')
+    assert visible()==ids
+    if not js:
+        assert not page.locator('[data-intelligence-controls]').is_visible()
+        return
+    toggle=page.locator('.intelligence-filters > summary')
+    toggle.click()
+    delta=page.locator('[data-delta-only]')
+    if len(links)==1:
+        assert delta.is_disabled() and page.locator('[data-delta-baseline]').is_disabled()
+        toggle.click()
+        return
+    cutoff=expected.select_one('[data-delta-baseline] option')['value']
+    assert page.locator('[data-delta-baseline]').input_value()==cutoff
+    changed=[]
+    for card in cards:
+        times=json.loads(card['data-change-times'])
+        # A broken source and its copy can both have empty time lists. Check
+        # explicit statuses against the selected edition's independent clock.
+        if card['data-change-status'] in ('NEW','UPDATED','REVERSAL','CORRECTION'):
+            assert card.select_one('.story-origin time')['datetime'] in times, card['data-story-id']
+        if any(datetime.fromisoformat(t)>datetime.fromisoformat(cutoff) for t in times):
+            changed.append(card)
+    delta.check()
+    assert visible()==[card['data-story-id'] for card in changed]
+    tag=next((tag for card in changed for tag in card['data-driver-tags'].split()),None)
+    if tag:
+        toggle.click()
+        page.locator(f'[data-driver-tag="{tag}"]:visible').first.click()
+        assert visible()==[card['data-story-id'] for card in changed if tag in card['data-driver-tags'].split()]
+        toggle.click()
+    page.locator('[data-clear-filters]').click()
+    assert visible()==ids and not delta.is_checked()
+    toggle.click()
+
+
 def run(root=ROOT,screenshots=None):
     root=Path(root);receipt=integrity(root)
     expected=BeautifulSoup((root/'docs/data/day-snapshot.html').read_text(),'html.parser')
+    days=json.loads((root/'docs/data/days.json').read_text(encoding='utf-8'))
+    day=next(d for d in days if d['date']==receipt['day_id'])
     headline=expected.select_one('.hero h2').get_text(strip=True)
     summary=expected.select_one('.hero .abstract').get_text(' ',strip=True)
     if screenshots:screenshots.mkdir(parents=True,exist_ok=True)
@@ -63,6 +116,9 @@ def run(root=ROOT,screenshots=None):
                 assert not errors,errors
                 assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+1')
                 if screenshots:page.screenshot(path=str(screenshots/f'{width}-current.png'))
+                check_saved_day(page,expected,day,js)
+                assert not errors,errors
+                assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+1')
                 context.close()
             browser.close()
     finally:server.shutdown();server.server_close()
