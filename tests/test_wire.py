@@ -36,8 +36,34 @@ class WireTests(unittest.TestCase):
                 self.assertIsNone(result['last_success_at'])
 
     def test_all_failed_providers_fail_the_job(self):
-        with mock.patch.object(wire, 'run_monitor'), mock.patch.dict(wire.PROVIDER_HEALTH, {'A': {'status': 'error'}}, clear=True):
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(wire, 'BASE_DIR', directory), \
+                mock.patch.object(wire, 'run_monitor') as collect, \
+                mock.patch.dict(wire.PROVIDER_HEALTH, {'A': {'status': 'error'}}, clear=True):
             self.assertEqual(wire.main(), 1)
+            collect.assert_called_once_with()
+
+    def test_collection_releases_the_publication_lock_after_an_error(self):
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(wire, 'BASE_DIR', directory), \
+                mock.patch.object(wire, 'run_monitor', side_effect=[RuntimeError('offline'), 1]) as collect, \
+                mock.patch.dict(wire.PROVIDER_HEALTH, {'A': {'status': 'ok'}}, clear=True):
+            self.assertEqual(wire.main(), 1)
+            self.assertEqual(wire.main(), 0)
+            self.assertEqual(collect.call_count, 2)
+
+    @unittest.skipUnless(wire.os.name == 'nt', 'Windows publisher uses a first-byte lock')
+    def test_busy_windows_publisher_blocks_collection(self):
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(wire, 'BASE_DIR', directory), \
+                mock.patch.object(wire, 'run_monitor') as collect:
+            path = Path(directory) / '.work/publication.lock'
+            path.parent.mkdir()
+            with path.open('a+') as lock:
+                wire.msvcrt.locking(lock.fileno(), wire.msvcrt.LK_NBLCK, 1)
+                try:
+                    self.assertEqual(wire.main(), 1)
+                    collect.assert_not_called()
+                finally:
+                    lock.seek(0)
+                    wire.msvcrt.locking(lock.fileno(), wire.msvcrt.LK_UNLCK, 1)
 
     def test_wire_does_not_have_telegram_dispatch(self):
         self.assertFalse(hasattr(wire, 'send_telegram_flash'))

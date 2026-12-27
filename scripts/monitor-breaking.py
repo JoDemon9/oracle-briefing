@@ -10,7 +10,10 @@ When a keyword indicates potentially important news:
 """
 
 import os
-import fcntl
+if os.name == 'nt':
+    import msvcrt
+else:
+    import fcntl
 import sys
 import json
 import time
@@ -436,9 +439,19 @@ def main():
         # Share the local snapshot-promotion lock; RSS collection/schedules stay independent.
         lock_dir=os.path.join(BASE_DIR,'.work')
         os.makedirs(lock_dir,exist_ok=True)
-        with open(os.path.join(lock_dir,'publication.lock'),'a') as lock:
-            fcntl.flock(lock,fcntl.LOCK_EX)
-            run_monitor()
+        with open(os.path.join(lock_dir,'publication.lock'),'a+') as lock:
+            if os.name == 'nt':
+                # Match the publisher's first-byte lock on Windows.
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                fcntl.flock(lock,fcntl.LOCK_EX)
+            try:
+                run_monitor()
+            finally:
+                if os.name == 'nt':
+                    lock.seek(0)
+                    msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
         return 0 if any(x['status'] == 'ok' for x in PROVIDER_HEALTH.values()) else 1
     except Exception as error:
         print(f'Monitor failed: {type(error).__name__}', file=sys.stderr)
