@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "day_id": "2026-12-27",
-  "release_id": "5370fa1de9c4e37aa9f723539e73eb05550050b496276b8e962b7ecd138ec249",
+  "release_id": "0babe93f69f0de7838788701ee6647755bf5fc696ee35c0c728f32b37cd3c9ab",
   "files": {
     "assets/latest-briefing.js": "118770c5b61eba09ca493a67d168e7188ef85388c608297e71ae0a18895e7d4b",
     "assets/snapshot-objects/08bc3367a2fae33a1844da81c64e167130a72415c7f106e7f37debf44634bc7c.webp": "08bc3367a2fae33a1844da81c64e167130a72415c7f106e7f37debf44634bc7c",
@@ -19,20 +19,20 @@
     "assets/snapshot-objects/aec8d9e71847d691cce916d571524791c48f96c6f3bf1305ef1c0c1d7d6f94ce.webp": "aec8d9e71847d691cce916d571524791c48f96c6f3bf1305ef1c0c1d7d6f94ce",
     "assets/snapshot-objects/b95750981168f7ff41d7b5edfe705975e5f13183deddcae1454866226b8317e5.css": "b95750981168f7ff41d7b5edfe705975e5f13183deddcae1454866226b8317e5",
     "assets/snapshot-objects/c8bdaf163ea60834d4bdd6808887f210d239fd0e7e9faf004d13235c3fd3b5b3.png": "c8bdaf163ea60834d4bdd6808887f210d239fd0e7e9faf004d13235c3fd3b5b3",
+    "assets/snapshot-objects/cab43da10c5e4092d7655e24fd22379591af31cf4439cb9d34b59f4c2aa41af4.js": "cab43da10c5e4092d7655e24fd22379591af31cf4439cb9d34b59f4c2aa41af4",
     "assets/snapshot-objects/ce926f56757ed4be43789c180415261731581cd6266dea1e1d852dde8470a9db.css": "ce926f56757ed4be43789c180415261731581cd6266dea1e1d852dde8470a9db",
     "assets/snapshot-objects/d074f73dcd685aeac41da1606bdb08886015e5ebafd1cb19ef5830683c05db22.webp": "d074f73dcd685aeac41da1606bdb08886015e5ebafd1cb19ef5830683c05db22",
     "assets/snapshot-objects/d29ca68865d6664650ca76318b53de0486de3270b4a8fb8e29d10d107dc45740.webp": "d29ca68865d6664650ca76318b53de0486de3270b4a8fb8e29d10d107dc45740",
-    "assets/snapshot-objects/e81586839ff91d17a60dcf106c5f33018009d8e5be248f14e55445126ebc9e52.js": "e81586839ff91d17a60dcf106c5f33018009d8e5be248f14e55445126ebc9e52",
     "assets/snapshot-objects/fbee5fb3b054196a663c02904cb7fcfcfc305dad5ec961da27a753096c5cdad1.webp": "fbee5fb3b054196a663c02904cb7fcfcfc305dad5ec961da27a753096c5cdad1",
     "assets/snapshot-objects/fca32a69cb9004ba25ee21b71baf84ba1f72b361b6c016efe1b1c5c59a0ce0c9.webp": "fca32a69cb9004ba25ee21b71baf84ba1f72b361b6c016efe1b1c5c59a0ce0c9",
     "assets/snapshot-objects/ff7c920a0e5dacc0e8e63c62e64c4a481bb715906e34ede0936278ebaef893f8.webp": "ff7c920a0e5dacc0e8e63c62e64c4a481bb715906e34ede0936278ebaef893f8",
-    "data/day-latest.json": "a28e4296292a3df7677a5110cdcfd6086a4c7808d94a80d5378dd0eb1b9716cc",
-    "data/day-snapshot.html": "4e701ff043033d6a941afb250e39142246148fd394bac8bdd2e7b36530ead3af",
-    "data/days.json": "d7010f5f9a7fad5c9c469cc51a34120dda23f2fec1462d428343910fe6df8c81",
+    "data/day-latest.json": "21f1494fc43982c33279d3e416c3571a8614b8e4228d21525f726f1cd76891b8",
+    "data/day-snapshot.html": "3c20f999b247fda6edea51faaf1979ca184a17d068c80840cb2c23d42b3f3adf",
+    "data/days.json": "f54b153e7d7e6c6b828376d0ec9e0c303c78b01f84b35149a5659db3f4f66a6c",
     "data/editions.json": "5dbee73492a8c81c924cb11c306e783bb3a965dfb5559549b78595b6bc60c751",
-    "data/latest-snapshot.html": "f2a71acbfdeff0a39cf6a39823326781f430fe29ade45f3636e6b85ff6a15adb",
-    "data/latest.json": "1eedf350e352d13043c6bbac97f18a1f5e8e90ce6b579750927fefcf040acba4",
-    "index.html": "51579a5475e867f89daa4dceb831db9bffc9e82fdf7214cd4d7bb2eadadc99db"
+    "data/latest-snapshot.html": "b1c869a27b3fecca098e2ac55131b078703a20d86321912143e9d8477004a276",
+    "data/latest.json": "f54e66f34a515cdf5edb08c8402ce04bfeb2a64f831f172285383069edd604b4",
+    "index.html": "2de4ad5b0d1bbcfb4aeeab0eebe77c823e3fec990a72818c63ef5ba4408cc6c0"
   },
   "scope": "Central daily newspaper and compatibility descriptors; Wire remains independent."
 }
