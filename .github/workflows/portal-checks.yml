@@ -3,7 +3,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    paths: ['docs/index.html', 'docs/assets/edition-registry.js', 'docs/data/editions.json', 'scripts/**', 'tests/**', '.github/workflows/**']
+    paths: ['docs/index.html', 'docs/portal-archive.html', 'docs/assets/wire.js', 'docs/assets/edition-registry.js', 'docs/data/editions.json', 'scripts/**', 'tests/**', '.github/workflows/**']
   workflow_dispatch:
     inputs:
       full_regression:
@@ -19,6 +19,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Select publication checks
         id: scope
         env:
@@ -34,9 +35,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install playwright beautifulsoup4
+      - run: python -m playwright install --with-deps chromium
       - if: steps.scope.outputs.profile != 'central'
         run: python -m unittest discover -s tests -q
-      - run: python -m playwright install --with-deps chromium
       - if: steps.scope.outputs.profile == 'full'
         run: python tests/browser_checks.py --screenshots /tmp/oracle-portal-preview
       - run: python tests/daily_smoke.py --screenshots /tmp/oracle-central-preview

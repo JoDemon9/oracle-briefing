@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-28
+
+- The Wire now identifies the last successful collection in Cyprus time,
+  including partial coverage, failed attempts, late and saved data. A visible
+  page checks at most twice an hour. Background tabs do not poll.
+- Added a native keyboard dialog with focus return, a pause control and
+  reduced motion support. The saved headlines remain readable if the
+  network or stylesheet service fails. JavaScript-only controls are hidden
+  when it is off.
+- Maintenance exercises the Wire with simulated failures in Chromium.
+  The existing portal browser audit passed all nine cases. The collection
+  schedule and the two daily smoke configurations are unchanged.
+
 ## 2026-12-27
 
 - The portal could pass while every daily change timestamp was missing.
