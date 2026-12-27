@@ -10,7 +10,8 @@ def classify(root,base):
         if not base:raise ValueError('Missing baseline')
         files=subprocess.check_output(['git','-C',str(root),'diff','--name-only',base,'--'],text=True,stderr=subprocess.DEVNULL).splitlines()
         files+=subprocess.check_output(['git','-C',str(root),'ls-files','--others','--exclude-standard'],text=True).splitlines()
-        profile='maintenance' if any(p.startswith(('scripts/','tests/','.github/')) for p in files) else 'central'
+        profile='maintenance' if any(p.startswith(('scripts/','tests/','.github/')) or
+                                     p in ('docs/portal-archive.html','docs/assets/wire.js') for p in files) else 'central'
     except (ValueError,subprocess.CalledProcessError):files=[];profile='maintenance'
     return {'profile':profile,'changed_files':files,'policy':'Daily receipt integrity and two current-page preview cases. Maintenance adds units; full historical audits are explicit only.'}
 
