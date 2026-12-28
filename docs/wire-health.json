@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T18:58:03.389329+00:00",
-  "last_success_at": "2026-12-28T18:58:03.389329+00:00",
+  "checked_at": "2026-12-28T19:26:40.934297+00:00",
+  "last_success_at": "2026-12-28T19:26:40.934297+00:00",
   "status": "ok",
   "successful_providers": 12,
   "total_providers": 12,
-  "new_items": 41,
+  "new_items": 12,
   "providers": {
     "BBC World": {
       "status": "ok",
