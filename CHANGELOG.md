@@ -2,6 +2,11 @@
 
 ## 2026-12-28
 
+- When one publisher revises the headline at the same URL, the latest
+  dated version now takes one slot. Apply this before category limits in
+  the collector and in the reader for older saved feeds. Separate URLs
+  and different publishers stay distinct.
+
 - Kept two Wire slots per hour, now at minutes 11 and 41 UTC. A new
   newspaper or Wire maintenance push can also recover an overdue feed.
   Queued events read current main and skip recent attempts before setup.

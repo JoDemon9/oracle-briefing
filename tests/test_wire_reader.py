@@ -12,6 +12,7 @@ class WireReaderTests(unittest.TestCase):
         requests, errors = [], []
         items = [dict(title='Report '+str(i),link='https://example.org/'+str(i),
                       published_at='2026-12-27T09:00:00Z') for i in [1,2]]
+        items.insert(0,dict(items[0],title='Older headline',published_at='2026-12-27T08:30:00Z'))
         report = dict(status='degraded',last_success_at='2026-12-27T10:00:00Z')
         def route(r):
             path = urlsplit(r.request.url).path.split('/')[-1]
@@ -39,6 +40,7 @@ class WireReaderTests(unittest.TestCase):
             self.assertEqual(len(requests),2)
             open_button = page.locator('#openWireDrawerBtn')
             open_button.press('Enter')
+            self.assertEqual(page.locator('#wireDrawerContent a').all_text_contents(),['Report 1','Report 2'])
             self.assertEqual(page.evaluate('document.activeElement.id'),'closeWireDrawerBtn')
             page.keyboard.press('Tab')
             self.assertTrue(page.locator('#wireDrawerContent a:focus').count())

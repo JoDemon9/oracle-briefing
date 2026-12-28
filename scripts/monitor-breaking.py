@@ -194,8 +194,15 @@ def save_live_wire(items):
 
     # Enforce valid HTTP/HTTPS URL
     valid_items = [itm for itm in items if (itm.get('link') or '').startswith('http')]
-    sorted_items = sorted(valid_items, key=lambda x: x.get('timestamp', 0), reverse=True)
+    sorted_items = sorted(valid_items, key=lambda x: (x.get('timestamp', 0), x.get('retrieved_at') or ''), reverse=True)
+    retained_links = set()
     for itm in sorted_items:
+        # A publisher can revise a headline in place. Keep its newest dated
+        # version before allocating slots, without combining related articles.
+        key = (itm.get('source'), itm['link'])
+        if key in retained_links:
+            continue
+        retained_links.add(key)
         cat = itm.get('category', 'international')
         if cat in cat_buckets:
             if len(cat_buckets[cat]) < cat_limits[cat]:

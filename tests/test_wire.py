@@ -69,6 +69,19 @@ class WireTimingTests(unittest.TestCase):
             self.assertEqual(items[1],old)
             self.assertEqual(wire.load_cache()['seen_hashes'],[str(i) for i in range(1,500)]+[items[0]['id']])
 
+    def test_same_publisher_link_uses_newest_revision_before_category_cap(self):
+        items = [dict(source='News',category='sports',timestamp=i,title=str(i),
+                      link=f'https://example.org/{i}') for i in range(8)]
+        items.append(dict(items[-1],timestamp=8,title='Revised'))
+        items.append(dict(items[-1],source='Another source',timestamp=9))
+        with tempfile.TemporaryDirectory() as tmp:
+            paths = [str(Path(tmp)/str(i)) for i in range(3)]
+            with mock.patch.multiple(wire,LIVE_WIRE_FILE=paths[0],DOCS_WIRE_FILE=paths[1],DOCS_SUB_WIRE_FILE=paths[2]):
+                wire.save_live_wire(items)
+            for path in paths:
+                saved = json.loads(Path(path).read_text())
+                self.assertEqual([x['timestamp'] for x in saved],[9,8,6,5,4,3,2,1])
+
     def test_total_outage_keeps_saved_headlines_cache_and_last_success(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(wire.PROVIDER_HEALTH,clear=True), \
                 mock.patch.object(wire,'SOURCES',[]),mock.patch.object(wire,'save_cache') as cache, \
