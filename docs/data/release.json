@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "day_id": "2026-12-28",
-  "release_id": "662c2723043f8afe5a677a6357edbda5c7e5b654de3e3ff4cc9832c436842109",
+  "release_id": "6f1e54739a5b0aca8a00899dff3c5fa0d7e819ce0a1a8e52bc207113dc4f322a",
   "files": {
     "assets/latest-briefing.js": "118770c5b61eba09ca493a67d168e7188ef85388c608297e71ae0a18895e7d4b",
     "assets/snapshot-objects/149c7026dac9ab695c8d7373060a12bc0c217b01c7e08e6f61331f099d749db0.webp": "149c7026dac9ab695c8d7373060a12bc0c217b01c7e08e6f61331f099d749db0",
@@ -15,23 +15,23 @@
     "assets/snapshot-objects/7926256fb0e76f65ba3a873a58cf6f6d43ca36ee17fbcaf191c2d9fe53bc4ead.css": "7926256fb0e76f65ba3a873a58cf6f6d43ca36ee17fbcaf191c2d9fe53bc4ead",
     "assets/snapshot-objects/8012cabb691813cd57ad473082bddc31c5c043f611b7a1c50178ef0ffaef8f3c.jpg": "8012cabb691813cd57ad473082bddc31c5c043f611b7a1c50178ef0ffaef8f3c",
     "assets/snapshot-objects/8ace3aae37c9e0d37801d512a1dcf11ef2fdc034f51d13bec277518f7910d5a1.svg": "8ace3aae37c9e0d37801d512a1dcf11ef2fdc034f51d13bec277518f7910d5a1",
+    "assets/snapshot-objects/8d20dd7e0aab561d0b5c226a38f7cd4f6c5b054bac99242553b42b68af3fbdfa.css": "8d20dd7e0aab561d0b5c226a38f7cd4f6c5b054bac99242553b42b68af3fbdfa",
     "assets/snapshot-objects/96c3da8486444f62895d643ba296fc4267e5deae7514dc829e52561498d0b3e0.webp": "96c3da8486444f62895d643ba296fc4267e5deae7514dc829e52561498d0b3e0",
-    "assets/snapshot-objects/a894b7afb71f3a2ac062a580760966577d0618072ce6b79a6b207d6a21296591.css": "a894b7afb71f3a2ac062a580760966577d0618072ce6b79a6b207d6a21296591",
     "assets/snapshot-objects/a9186b31882f796c0c359e9646725e0bc410f7332d80f919678eaf7bb31c0dae.webp": "a9186b31882f796c0c359e9646725e0bc410f7332d80f919678eaf7bb31c0dae",
+    "assets/snapshot-objects/ac5178ba3f29c588bab65dadbd94675964a9bef1d7786078f6c09659df9838c0.js": "ac5178ba3f29c588bab65dadbd94675964a9bef1d7786078f6c09659df9838c0",
     "assets/snapshot-objects/af0ae0b04d0d3bd82023c4f55b39b945f3403cdbca4024fc50ac10a34ff9216d.webp": "af0ae0b04d0d3bd82023c4f55b39b945f3403cdbca4024fc50ac10a34ff9216d",
     "assets/snapshot-objects/b4ffb43d7d33660c5ecdc8679dd77b7c95acea8fc6bbdc1a53d68983539960ff.webp": "b4ffb43d7d33660c5ecdc8679dd77b7c95acea8fc6bbdc1a53d68983539960ff",
     "assets/snapshot-objects/b9667dd6a31695a7fedd6c0ad3d29341ba41ff379acbd67e31c1325303647aa0.webp": "b9667dd6a31695a7fedd6c0ad3d29341ba41ff379acbd67e31c1325303647aa0",
     "assets/snapshot-objects/bf41e543c07a2ad65336379b328a48950222509ccaa5654ac8805d18d44fa327.webp": "bf41e543c07a2ad65336379b328a48950222509ccaa5654ac8805d18d44fa327",
-    "assets/snapshot-objects/c25b47f8186d41dbda399e9de1e22a6ca1cf114a8e1d1d6e247313014f30c643.js": "c25b47f8186d41dbda399e9de1e22a6ca1cf114a8e1d1d6e247313014f30c643",
     "assets/snapshot-objects/c8bdaf163ea60834d4bdd6808887f210d239fd0e7e9faf004d13235c3fd3b5b3.png": "c8bdaf163ea60834d4bdd6808887f210d239fd0e7e9faf004d13235c3fd3b5b3",
     "assets/snapshot-objects/d9344527b782abfd610cf718ca5ef6fedd27c5e2dcf357860d68651587a3a022.webp": "d9344527b782abfd610cf718ca5ef6fedd27c5e2dcf357860d68651587a3a022",
-    "data/day-latest.json": "700ab4ab3123ce3e08b6de55cf0c6ad3b89b8e5b77efc250ddf0f610f18e8779",
-    "data/day-snapshot.html": "e071f09fb92b554bd1c7b3d340eb313401bd568715023b524a81ff8754dc3d2d",
+    "data/day-latest.json": "a892d8cb4f46faae4b219bda96bb364f3d4eeae9159f138bba6d108f27608eec",
+    "data/day-snapshot.html": "dcb7046f38c1396e8874935441a92641ff32a893b7411fc43b85d8fa18060719",
     "data/days.json": "a3c1cd0dbd70978813d5d8913c7c4d35da1a2b470195656f385957d115fa38b5",
     "data/editions.json": "8d08066d9622400aca92ec8d3f95a5dcd59941e03b5f3fadc79da0cf5294184c",
-    "data/latest-snapshot.html": "68ab0f25a88718e01ae8273e786c9a1974172e6c4ad13deb4e5bd9d3357267a8",
-    "data/latest.json": "8c78d4227d331a2ec53a1cd6f3255a61570d7651866f807e6d6b65907f5938bf",
-    "index.html": "d5ba0ea10e48f45b721bdeecba57cbd73cbdc8c2ae3612ad75ea7017745ae799"
+    "data/latest-snapshot.html": "24784ce07a738e9c14804b01cd8bfe68885b3e6b78ed63e06d6075ae773c2a68",
+    "data/latest.json": "b5a487b52a1f32122cea01911b656ab4a93c7013ddd353f6bb6eaa3302da56d1",
+    "index.html": "c18d4c4c4d5ad8d38b245b9964f216679aab03719d4aa9d4891014c0d774e4f4"
   },
   "scope": "Central daily newspaper and compatibility descriptors; Wire remains independent."
 }
