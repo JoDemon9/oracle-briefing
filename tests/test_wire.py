@@ -10,6 +10,78 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('wire', ROOT/'scripts/monitor-breaking.py')
 wire = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(wire)
+gate_spec = importlib.util.spec_from_file_location('wire_due', ROOT/'scripts/wire_due.py')
+gate = importlib.util.module_from_spec(gate_spec)
+gate_spec.loader.exec_module(gate)
+
+
+class WireTimingTests(unittest.TestCase):
+    def test_schedule_and_publication_share_the_latest_state(self):
+        now = datetime(2026, 12, 28, 0, 11, tzinfo=timezone.utc)
+        for minutes, scheduled, pushed in ((1,False,False),(12,False,False),
+                                           (30,True,False),(59,True,False),(60,True,True)):
+            when = (now - timedelta(minutes=minutes)).isoformat()
+            health = dict(checked_at=when,last_success_at=when)
+            self.assertEqual(gate.decision(health, now, 'schedule')[0], scheduled)
+            self.assertEqual(gate.decision(health, now, 'push')[0], pushed)
+            self.assertTrue(gate.decision(health, now, 'workflow_dispatch')[0])
+        health = dict(checked_at=now.isoformat(),last_success_at=None)
+        self.assertFalse(gate.decision(health, now, 'push')[0])
+        self.assertTrue(gate.decision(health, now + timedelta(minutes=30), 'push')[0])
+
+    def test_deduplicate_delayed_jobs_and_recover_bad_receipts(self):
+        now = datetime(2026, 12, 28, 7, 29, tzinfo=timezone.utc)
+        for value in (None, {}, 'bad', '2026-12-28T07:28', '2099-12-28T07:29Z'):
+            self.assertTrue(gate.decision({'checked_at':value}, now, 'schedule')[0])
+        health = {'checked_at':'2026-12-28T09:01:00+02:00'}
+        self.assertFalse(gate.decision(health, now, 'schedule')[0])
+        self.assertTrue(gate.decision(health, now + timedelta(minutes=12), 'schedule')[0])
+
+    def test_workflow_can_recover_without_triggering_on_its_own_outputs(self):
+        text = (ROOT/'.github/workflows/wire-monitor.yml').read_text(encoding='utf-8')
+        self.assertIn('docs/data/day-latest.json', text)
+        self.assertIn('ref: main', text)
+        self.assertIn('group: oracle-wire-main', text)
+        self.assertEqual(text.count('cron:'), 2)
+        self.assertLess(text.index('scripts/wire_due.py\n      - uses:'), text.index('pip install'))
+        for path in ('live-wire.json','wire-health.json','breaking-cache.json'):
+            self.assertNotIn(path, text.split('permissions:')[0])
+
+    def test_repeated_items_do_not_displace_other_headlines(self):
+        stamp = datetime.now(timezone.utc).isoformat()
+        item = dict(title='Recent report',link='https://example.org/a',description='',source='Test',lang='en',pub_date=stamp)
+        key = wire.hashlib.sha256((item['link']+item['title']).encode()).hexdigest()
+        old = dict(item,id=key,published_at=stamp,retrieved_at=stamp)
+        new = dict(item,title='Another report',link='https://example.org/b')
+        def fetch(source):
+            wire.PROVIDER_HEALTH['test'] = {'status':'ok'}
+            return [item,new,new]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(wire.PROVIDER_HEALTH,clear=True), \
+                mock.patch.object(wire,'SOURCES',[{}]), mock.patch.object(wire,'fetch_feed',side_effect=fetch), \
+                mock.patch.object(wire,'load_live_wire',return_value=[old,old]), \
+                mock.patch.object(wire,'save_live_wire') as save, mock.patch.object(wire,'write_health'), \
+                mock.patch.object(wire,'CACHE_FILE',str(Path(tmp)/'cache.json')):
+            wire.save_cache({'seen_hashes':[str(i) for i in range(500)]})
+            self.assertEqual(wire.run_monitor(),1)
+            items = save.call_args.args[0]
+            self.assertEqual(len(items),2)
+            self.assertTrue(items[0]['time_str'].endswith(' · Κύπρος'))
+            self.assertEqual(items[1],old)
+            self.assertEqual(wire.load_cache()['seen_hashes'],[str(i) for i in range(1,500)]+[items[0]['id']])
+
+    def test_total_outage_keeps_saved_headlines_cache_and_last_success(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(wire.PROVIDER_HEALTH,clear=True), \
+                mock.patch.object(wire,'SOURCES',[]),mock.patch.object(wire,'save_cache') as cache, \
+                mock.patch.object(wire,'save_live_wire') as feed, \
+                mock.patch.object(wire,'HEALTH_FILE',str(Path(tmp)/'health.json')):
+            previous = '2026-12-27T23:11:00Z'
+            Path(wire.HEALTH_FILE).write_text(json.dumps({'last_success_at':previous}))
+            self.assertEqual(wire.run_monitor(),0)
+            cache.assert_not_called()
+            feed.assert_not_called()
+            report=json.loads(Path(wire.HEALTH_FILE).read_text())
+            self.assertEqual(report['last_success_at'],previous)
+            self.assertEqual(report['status'],'failed')
 
 
 class WireTests(unittest.TestCase):
