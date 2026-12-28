@@ -87,7 +87,16 @@
       } catch { return false; }
     });
     if (!valid.length) return false;
-    items = valid;
+    // Older saved feeds may include multiple headlines for one publisher URL.
+    const seen = new Set();
+    const published = item => Date.parse(item.published_at) || 0;
+    const collected = item => Date.parse(item.retrieved_at) || 0;
+    items = valid.sort((a,b) => published(b)-published(a) || collected(b)-collected(a)).filter(item => {
+      const key = JSON.stringify([item.source,item.link]);
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
     showPause();
     saved = fallback;
     index = 0;
