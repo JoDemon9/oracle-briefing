@@ -16,7 +16,6 @@ else:
     import fcntl
 import sys
 import json
-import time
 import hashlib
 import re
 import urllib.request
@@ -379,17 +378,28 @@ def write_health(new_items):
 def run_monitor():
     print("[*] 24/7 Breaking Wire Monitor running...", file=sys.stderr)
     cache = load_cache()
-    seen_hashes = set(cache.get('seen_hashes', []))
-    current_time = time.time()
+    # save_cache keeps the last 500. A set makes eviction random on each run.
+    seen_hashes = dict.fromkeys(cache.get('seen_hashes', []))
 
-    wire_items = [x for x in load_live_wire() if x.get('published_at') and
-                  eligible({'title': x.get('title'), 'pub_date': x['published_at']})]
+    retained = {}
+    for item in load_live_wire():
+        if not item.get('published_at') or not eligible({'title': item.get('title'), 'pub_date': item['published_at']}):
+            continue
+        key = item.get('id') or hashlib.sha256((item['link'] + item['title']).encode('utf-8')).hexdigest()
+        retained.setdefault(key, item)
+    wire_items = list(retained.values())
     new_wire_count = 0
 
     all_harvested = []
+    PROVIDER_HEALTH.clear()
     for src in SOURCES:
         items = fetch_feed(src)
         all_harvested.extend(items)
+
+    if not any(provider['status'] == 'ok' for provider in PROVIDER_HEALTH.values()):
+        # A failed attempt can update health, never replace the last usable feed.
+        write_health(0)
+        return 0
 
     for item in all_harvested:
         if not eligible(item):
@@ -397,10 +407,10 @@ def run_monitor():
         if not (item.get('link') or '').startswith('http'):
             continue
         h = hashlib.sha256((item['link'] + item['title']).encode('utf-8')).hexdigest()
-        if h in seen_hashes:
+        if h in seen_hashes or h in retained:
             continue
 
-        seen_hashes.add(h)
+        seen_hashes[h] = None
         item_obj = {
             'id': h,
             'title': item['title'],
@@ -411,7 +421,7 @@ def run_monitor():
             'timestamp': int(publication_time(item['pub_date']).timestamp()),
             'published_at': publication_time(item['pub_date']).isoformat(),
             'retrieved_at': datetime.now(timezone.utc).isoformat(),
-            'time_str': publication_time(item['pub_date']).astimezone(NICOSIA).strftime('%d/%m %H:%M · Κύπρος'),
+            'time_str': publication_time(item['pub_date']).astimezone(NICOSIA).strftime('%d/%m %H:%M') + ' · Κύπρος',
             'is_breaking': False
         }
 

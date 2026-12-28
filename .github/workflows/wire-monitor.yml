@@ -1,7 +1,15 @@
 name: Wire collection (no edition generation or Telegram)
 on:
   schedule:
-    - cron: '15,45 * * * *'
+    - cron: '11 * * * *'
+    - cron: '41 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - docs/data/day-latest.json
+      - .github/workflows/wire-monitor.yml
+      - scripts/wire_due.py
+      - scripts/monitor-breaking.py
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,23 +18,38 @@ concurrency:
   cancel-in-progress: false
 jobs:
   wire:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.repository == 'JoDemon9/oracle-briefing'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A delayed or queued event must see the latest successful collection.
+          ref: main
+      - name: Check the current Wire before installing dependencies
+        id: due
+        run: python3 scripts/wire_due.py
       - uses: actions/setup-python@v5
+        if: steps.due.outputs.collect == 'true'
         with:
           python-version: '3.12'
       - run: pip install beautifulsoup4
+        if: steps.due.outputs.collect == 'true'
       - run: python -m unittest discover -s tests -p 'test_wire.py' -v
+        if: steps.due.outputs.collect == 'true'
       - name: Collect dated news and provider health
+        if: steps.due.outputs.collect == 'true'
         id: collect
         continue-on-error: true
         run: python scripts/monitor-breaking.py
       - name: Persist only wire data and health
-        if: always()
+        if: "!cancelled() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure')"
         run: |
+          # Never commit partial output if a write failed before the health record.
+          if git diff --quiet -- docs/wire-health.json; then
+            echo "Missing new collection receipt"
+            exit 1
+          fi
           git config user.name "The Oracle Wire"
           git config user.email "oracle-wire@users.noreply.github.com"
           git add scripts/live-wire.json scripts/breaking-cache.json docs/live-wire.json docs/briefings/live-wire.json docs/wire-health.json

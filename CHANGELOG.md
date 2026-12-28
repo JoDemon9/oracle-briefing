@@ -2,6 +2,15 @@
 
 ## 2026-12-28
 
+- Kept two Wire slots per hour, now at minutes 11 and 41 UTC. A new
+  newspaper or Wire maintenance push can also recover an overdue feed.
+  Queued events read current main and skip recent attempts before setup.
+  A manual dispatch remains available. No change to editorial schedules.
+- The collector retains recent IDs in order, removes repeated IDs from
+  saved feeds and keeps the previous feed and cache if all providers fail.
+  A failed check still records health. Cyprus time labels work on Windows.
+  All 25 local tests and both portal smoke configurations passed.
+
 - The Wire now identifies the last successful collection in Cyprus time,
   including partial coverage, failed attempts, late and saved data. A visible
   page checks at most twice an hour. Background tabs do not poll.
