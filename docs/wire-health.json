@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T18:11:23.443636+00:00",
-  "last_success_at": "2026-12-31T18:11:23.443636+00:00",
+  "checked_at": "2026-12-31T18:41:07.577863+00:00",
+  "last_success_at": "2026-12-31T18:41:07.577863+00:00",
   "status": "ok",
   "successful_providers": 12,
   "total_providers": 12,
-  "new_items": 16,
+  "new_items": 19,
   "providers": {
     "BBC World": {
       "status": "ok",
-      "items": 33
+      "items": 34
     },
     "France 24": {
       "status": "ok",
