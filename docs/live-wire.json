@@ -1,5 +1,47 @@
 [
   {
+    "id": "bf6355feac8a697e8f16607b3b38d51a8f557d7fa5e69c167b6809a4f0dc5812",
+    "title": "The interview that ended with a 10-year Israel ban",
+    "link": "https://cyprus-mail.com/2026/12/31/the-interview-that-ended-with-a-10-year-israel-ban",
+    "snippet": "This was quite a varied year, writing-wise, my topics ranging from housing schemes to veganism to board-game culture, to young Cypriots reading books (spoiler: they don’t), to battery storage and traffic congestion. In July I wrote about the ‘citizenship exam’ for third-country nationals, and how it",
+    "source": "Cyprus Mail",
+    "category": "cyprus",
+    "timestamp": 1798683900,
+    "published_at": "2026-12-31T02:25:00+00:00",
+    "retrieved_at": "2026-12-31T02:36:44.879850+00:00",
+    "time_str": "31/12 04:25 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "6ef8503c9303f74f28a2bf186545777507d74b7a5e001eb43c39c58bce16581d",
+    "title": "Our View: The days when Russia’s envoy imposed Moscow’s diktats on Cyprus are over",
+    "link": "https://cyprus-mail.com/2026/12/31/our-view-the-days-when-russias-envoy-imposed-moscows-diktats-on-cyprus-are-over",
+    "snippet": "The Russian Federation’s ambassador to Cyprus, Murat Zyazikov, has kept a low profile in the four years he has been on the island. This could be because he arrived shortly after Russia invaded Ukraine and the EU imposed sanctions which Cyprus also implemented. There has been a significant cooling of",
+    "source": "Cyprus Mail",
+    "category": "cyprus",
+    "timestamp": 1798683600,
+    "published_at": "2026-12-31T02:20:00+00:00",
+    "retrieved_at": "2026-12-31T02:36:44.879912+00:00",
+    "time_str": "31/12 04:20 · Κύπρος",
+    "is_breaking": true,
+    "tags": [
+      "sanctions"
+    ]
+  },
+  {
+    "id": "457815c5226809bcd41b460cecf9204003fd5aff11e61ecc72ab3ce2f6ca57ac",
+    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "snippet": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "source": "BBC World",
+    "category": "international",
+    "timestamp": 1798681959,
+    "published_at": "2026-12-31T01:52:39+00:00",
+    "retrieved_at": "2026-12-31T02:36:44.876833+00:00",
+    "time_str": "31/12 03:52 · Κύπρος",
+    "is_breaking": false
+  },
+  {
     "id": "90b8ddf1434d957b12e05911da8869eddebfa46d82d275af72c22b2d5a6747b0",
     "title": "China's factory activity contracts for a third straight month",
     "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
@@ -84,16 +126,29 @@
     "is_breaking": false
   },
   {
-    "id": "bc19573ca3040f4586b6227daaebf5a909f999dcc988a17603f1a701a70d902b",
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+    "id": "48abb5279aa951749f6f4ca967a9a292e4628de1c7d5911926213df8a025f9e6",
+    "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
     "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-    "snippet": "This is a breaking news story.",
+    "snippet": "Al Jazeera&#039;s Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
     "source": "Al Jazeera",
     "category": "international",
     "timestamp": 1798677646,
     "published_at": "2026-12-31T00:40:46+00:00",
-    "retrieved_at": "2026-12-31T01:58:40.306100+00:00",
+    "retrieved_at": "2026-12-31T02:36:44.877568+00:00",
     "time_str": "31/12 02:40 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "90ef3a5d24c380a761390056be43f2207158795c0c0841423da29eeefa7aa6a7",
+    "title": "California hit with record breaking storm, impacting millions",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+    "snippet": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798677002,
+    "published_at": "2026-12-31T00:30:02+00:00",
+    "retrieved_at": "2026-12-31T02:36:44.877611+00:00",
+    "time_str": "31/12 02:30 · Κύπρος",
     "is_breaking": true,
     "tags": [
       "breaking"
@@ -574,32 +629,6 @@
     "is_breaking": false
   },
   {
-    "id": "be938af374a0e4ddb2c47779a7a84fd76467933ffdb34fe6209966e1384e216f",
-    "title": "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
-    "link": "https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood",
-    "snippet": "A number of iconic personalities passed away in 2026, including political activists, legendary entertainers and long-serving political figures. From Dolly Parton to Jesse Jackson and from Gloria Steinem to Clint Eastwood, FRANCE 24 looks back at some of those we lost this past year.",
-    "source": "France 24",
-    "category": "international",
-    "timestamp": 1798662125,
-    "published_at": "2026-12-30T20:22:05+00:00",
-    "retrieved_at": "2026-12-30T21:40:05.255848+00:00",
-    "time_str": "30/12 22:22 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "cc0898d2cc0181813a9bdefb8810258196d58b3db0264c41b7d9ae37d8a3a769",
-    "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
-    "link": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
-    "snippet": "Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a \"dangerous escalation.\"",
-    "source": "DW World",
-    "category": "international",
-    "timestamp": 1798662120,
-    "published_at": "2026-12-30T20:22:00+00:00",
-    "retrieved_at": "2026-12-30T21:40:05.257169+00:00",
-    "time_str": "30/12 22:22 · Κύπρος",
-    "is_breaking": false
-  },
-  {
     "id": "371f03181aa0caa7eebe6457b214c261fe0240d626efb1c210337a0ea40d24d5",
     "title": "Στέιτ Ντιπάρτμεντ: Χαιρετίζει την απόφαση Τουρκίας να απαλλαγεί από τους S-400",
     "link": "https://www.sigmalive.com/news/international/1343867/steit-ntipartment-xairetizei-tin-apofasi-toyrkias-na-apallaghi-apo-toys-s-400",
@@ -679,32 +708,6 @@
     "published_at": "2026-12-30T19:43:26+00:00",
     "retrieved_at": "2026-12-30T21:40:05.258517+00:00",
     "time_str": "30/12 21:43 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "0f24ac61b3a9687da368394ea0a747cb7eee4ba7b3e79812f7ff58e13148b79b",
-    "title": "Το Snapchat θα περιορίσει τον χρόνο που περνούν οι έφηβοι στις οθόνες",
-    "link": "https://www.sigmalive.com/news/scitech/1343865/to-snapchat-tha-periorisei-ton-khrono-poy-pernoun-oi-efivoi-stis-othones",
-    "snippet": "Το Snapchat δέχτηκε σήμερα να καταβάλει αποζημίωση ύψους περίπου 350 εκατομμυρίων δολαρίων και να περιορίσει, θέτοντας προεπιλεγμένες ρυθμίσεις, τον χρόνο που περνούν μπροστά στις οθόνες οι έφηβοι, σε σαράντα Πολιτείες και εδάφη των ΗΠΑ, τέσσερις μήνες έπειτα από μια παρόμοια συμφωνία της Meta, ανακ",
-    "source": "Sigmalive",
-    "category": "cyprus",
-    "timestamp": 1798659676,
-    "published_at": "2026-12-30T19:41:16+00:00",
-    "retrieved_at": "2026-12-30T21:40:05.260330+00:00",
-    "time_str": "30/12 21:41 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "7f1833632df94f84057eeb10670c7e371bfcd430dc878d74833bd02f43c50a27",
-    "title": "«Να δοθεί στον Νικόλα ακόμη μια ευκαιρία» – Η σπαρακτική έκκληση της μητέρας του προς τον Υπουργό Υγείας για θεραπεία στη Βαρκελώνη",
-    "link": "https://www.philenews.com/kipros/koinonia/article/1814919/na-dothi-ston-nikola-akomi-mia-efkeria-i-sparaktiki-ekklisi-tis-miteras-tou-pros-ton-ipourgo-igias-gia-therapia-sti-varkeloni/",
-    "snippet": "Την έγκριση της μετάβασης του μικρού Νικόλα σε εξειδικευμένο παιδιατρικό νοσοκομείο στη Βαρκελώνη, προκειμένου να υποβληθεί σε περαιτέρω ανοσοθεραπεία, ζητά η μητέρα του, απευθύνοντας δημόσια έκκληση προς τον Υπουργό Υγείας, έπειτα από έξι χρόνια αλλεπάλληλων θεραπειών στην Κύπρο και το εξωτερικό. Τ",
-    "source": "Philenews",
-    "category": "cyprus",
-    "timestamp": 1798659417,
-    "published_at": "2026-12-30T19:36:57+00:00",
-    "retrieved_at": "2026-12-30T21:40:05.259495+00:00",
-    "time_str": "30/12 21:36 · Κύπρος",
     "is_breaking": false
   },
   {
