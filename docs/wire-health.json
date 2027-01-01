@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T00:27:15.621487+00:00",
-  "last_success_at": "2027-01-01T00:27:15.621487+00:00",
+  "checked_at": "2027-01-01T05:32:57.153399+00:00",
+  "last_success_at": "2027-01-01T05:32:57.153399+00:00",
   "status": "ok",
   "successful_providers": 12,
   "total_providers": 12,
-  "new_items": 18,
+  "new_items": 55,
   "providers": {
     "BBC World": {
       "status": "ok",
@@ -45,7 +45,7 @@
     },
     "BBC Sport": {
       "status": "ok",
-      "items": 76
+      "items": 68
     },
     "Sky Sports": {
       "status": "ok",
