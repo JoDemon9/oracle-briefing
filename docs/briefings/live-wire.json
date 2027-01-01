@@ -1,5 +1,31 @@
 [
   {
+    "id": "4255ef39989a1e39820611f7a6f7bcbfbdc05f5de0cc4d0b9d0c56384f81bad9",
+    "title": "Danes brave icy North Sea for New Year’s Eve swim",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+    "snippet": "Thousands gathered in Sondervig on Denmark&#039;s west coast for an annual New Year&#039;s Eve swim in the icy North Sea.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798762017,
+    "published_at": "2027-01-01T00:06:57+00:00",
+    "retrieved_at": "2027-01-01T00:27:15.616422+00:00",
+    "time_str": "01/01 02:06 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "9726fd4e5c8bad7f18daa8b89e7e71fdebc78a9eac27d87f19647bb0d50d0506",
+    "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+    "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+    "snippet": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798761600,
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "retrieved_at": "2027-01-01T00:27:15.616465+00:00",
+    "time_str": "01/01 02:00 · Κύπρος",
+    "is_breaking": false
+  },
+  {
     "id": "a21e2de9044ce66948b4fcff5329f0e89cb30f7c588aa383046250227d2e63b7",
     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -10,6 +36,32 @@
     "published_at": "2026-12-31T23:49:15+00:00",
     "retrieved_at": "2026-12-31T23:54:09.410439+00:00",
     "time_str": "01/01 01:49 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "9a234c64d3f2f3287976aa9289a7f4cb8593a9bf96ba1e6e06f54ebd7a81d23e",
+    "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+    "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+    "snippet": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798760845,
+    "published_at": "2026-12-31T23:47:25+00:00",
+    "retrieved_at": "2027-01-01T00:27:15.616504+00:00",
+    "time_str": "01/01 01:47 · Κύπρος",
+    "is_breaking": false
+  },
+  {
+    "id": "a4a5bb1d3733459e3c5a327fb5042953715d402ce6bee96d969652490d78b50a",
+    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+    "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+    "snippet": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+    "source": "Al Jazeera",
+    "category": "international",
+    "timestamp": 1798760746,
+    "published_at": "2026-12-31T23:45:46+00:00",
+    "retrieved_at": "2027-01-01T00:27:15.616544+00:00",
+    "time_str": "01/01 01:45 · Κύπρος",
     "is_breaking": false
   },
   {
@@ -605,58 +657,6 @@
     "published_at": "2026-12-31T18:58:36+00:00",
     "retrieved_at": "2026-12-31T23:54:09.411169+00:00",
     "time_str": "31/12 20:58 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "7171d8e80da91f7cc7eee0eb7e1f2f8d7ddc128ba3a25dc0788f9c4dacdbcdab",
-    "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-    "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-    "snippet": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798741235,
-    "published_at": "2026-12-31T18:20:35+00:00",
-    "retrieved_at": "2026-12-31T18:41:07.569938+00:00",
-    "time_str": "31/12 20:20 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "9f502775c93edd221c4871e6fa0f4a41f16902539bab065ee7ced3a42df713fb",
-    "title": "Cuba deploys military vehicle in Havana after US strike",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-    "snippet": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798740995,
-    "published_at": "2026-12-31T18:16:35+00:00",
-    "retrieved_at": "2026-12-31T18:41:07.570002+00:00",
-    "time_str": "31/12 20:16 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "945a7742c8c4d01905377e1f76956d5b7389924a4a565c32a524285f22597213",
-    "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-    "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-    "snippet": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
-    "source": "Al Jazeera",
-    "category": "international",
-    "timestamp": 1798740832,
-    "published_at": "2026-12-31T18:13:52+00:00",
-    "retrieved_at": "2026-12-31T18:41:07.570069+00:00",
-    "time_str": "31/12 20:13 · Κύπρος",
-    "is_breaking": false
-  },
-  {
-    "id": "5db948568a346757e56e77ada838e8beea6fef6c45ce514b03659639990a1dfd",
-    "title": "France takes down ID and passport website as a precaution after hacks",
-    "link": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
-    "snippet": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second such breach this year. It comes a day after Prime Minister Sébastien Lecornu warned that the country",
-    "source": "France 24",
-    "category": "international",
-    "timestamp": 1798740743,
-    "published_at": "2026-12-31T18:12:23+00:00",
-    "retrieved_at": "2026-12-31T18:41:07.569575+00:00",
-    "time_str": "31/12 20:12 · Κύπρος",
     "is_breaking": false
   },
   {

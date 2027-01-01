@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T23:54:09.417945+00:00",
-  "last_success_at": "2026-12-31T23:54:09.417945+00:00",
+  "checked_at": "2027-01-01T00:27:15.621487+00:00",
+  "last_success_at": "2027-01-01T00:27:15.621487+00:00",
   "status": "ok",
   "successful_providers": 12,
   "total_providers": 12,
-  "new_items": 72,
+  "new_items": 18,
   "providers": {
     "BBC World": {
       "status": "ok",
@@ -21,7 +21,7 @@
     },
     "DW World": {
       "status": "ok",
-      "items": 119
+      "items": 113
     },
     "CNBC Top News": {
       "status": "ok",
